@@ -1,25 +1,33 @@
 # Questions
 
-## 1. Git enna?
-Version control tool. Code history va save pannum.
+### 1. What is Git?
+Git is a version control tool. It is used to save and track code history.
 
-## 2. Git vs GitHub difference enna?
-Git = Tool. GitHub = Online website.
+### 2. What is the difference between Git and GitHub?
+Git is a tool. GitHub is an online website to store Git repositories.
 
-## 3. Working directory, Staging, Repository enna?
-Working = Edit panra edam. Staging = git add panna aprom. Repository = git commit panna aprom.
+### 3. What are Working Directory, Staging Area and Repository?
+- Working Directory - Where files are edited.
+- Staging Area - Where files are kept after `git add`.
+- Repository - Where files are saved after `git commit`.
 
-## 4. git add enna pannum?
-File ah staging ku anupum.
+### 4. What does `git add` do?
+It moves files from Working Directory to Staging Area.
 
-## 5. git commit enna pannum?
-Staging la irukura file ah save pannum.
+### 5. What does `git commit` do?
+It saves the staged files to the Repository with a message.
 
-## 6. git push enna pannum?
-Local commit ah GitHub ku anupum.
+### 6. What does `git push` do?
+It uploads local commits to GitHub (Remote Repository).
 
-## 7. Merge conflict eppo varum?
-Same line ah 2 branch la maathina varum.
+### 7. What does `git pull` do?
+It downloads latest changes from GitHub to local system.
 
-## 8. git log enna kaatum?
-Ellam commit history ya kaatum.
+### 8. What is a Branch?
+A branch is a separate line of development to work without affecting the main code.
+
+### 9. What is a Merge Conflict?
+A merge conflict occurs when two branches change the same line in the same file.
+
+### 10. What does `git log` do?
+It shows the commit history.
